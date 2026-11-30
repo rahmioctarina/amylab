@@ -1,2 +1,0 @@
-# amylab
-Learning Management Systen
